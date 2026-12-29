@@ -1,0 +1,63 @@
+<!-- local-study-pages-v1 -->
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>소개 · 배움의 기록</title>
+<link rel="canonical" href="https://dev-ryujihyun.github.io/about.html">
+<meta property="og:url" content="https://dev-ryujihyun.github.io/about.html">
+<meta property="og:title" content="소개 · 배움의 기록">
+<meta property="og:site_name" content="배움의 기록">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="wrap">
+  <a class="brand" href="index.html"><img src="mark.svg" width="34" height="34" alt="">배움의 기록</a>
+  <nav aria-label="기본 메뉴">
+    <a href="index.html#notes" >글 목록</a>
+    <a href="about.html" aria-current="page">소개</a>
+    <button id="theme" aria-label="어두운 화면으로 변경" title="어두운 화면으로 변경" hidden>
+     <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+       <path class="moon" d="M21 14A9 9 0 0 1 10 3a9.1 9.1 0 1 0 11 11Z"/>
+       <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></g>
+     </svg>
+    </button>
+  </nav>
+</header>
+<main class="wrap" id="main"><article>
+ <a class="back" href="index.html#notes">← 글 목록</a>
+ <p class="eyebrow">ABOUT</p>
+ <h1>질문 하나에서 시작하는 공부 기록</h1>
+ <div class="prose">
+  <p>수식을 읽을 때는 이해한 것 같은데, 책을 덮으면 설명이 막힐 때가 있습니다. 이곳은 그때 남은 질문을 하나씩 풀어 쓰는 블로그입니다.</p>
+  <h2>작은 예제부터 시작합니다</h2>
+  <p>예를 들어 두 묶음의 평균이 같으면 그 안의 값들도 비슷할까요? 숫자를 세 개씩만 놓아도 답이 보입니다.</p>
+  <figure>
+   <svg viewBox="0 0 550 184" role="img" aria-label="첫 묶음의 4, 5, 6은 가운데 모이고 둘째 묶음의 0, 5, 10은 넓게 퍼져 있습니다. 두 평균은 모두 5입니다.">
+    <path d="M64 51H507M64 119H507" stroke="currentColor" opacity=".35"/>
+    <path d="M285.5 16V147" stroke="currentColor" stroke-dasharray="3 4"/>
+    <g text-anchor="middle" font-size="16" font-weight="600" fill="currentColor">
+     <text x="27" y="57">A</text><text x="27" y="125">B</text>
+     <text x="64" y="166">0</text><text x="285.5" y="166">5</text><text x="507" y="166">10</text>
+    </g>
+    <g fill="var(--green)"><circle cx="241" cy="51" r="9"/><circle cx="285.5" cy="51" r="9"/><circle cx="330" cy="51" r="9"/></g>
+    <g fill="var(--orange)"><circle cx="64" cy="119" r="9"/><circle cx="285.5" cy="119" r="9"/><circle cx="507" cy="119" r="9"/></g>
+   </svg>
+   <figcaption>평균이 5로 같아도 값이 퍼진 정도는 다릅니다.</figcaption>
+  </figure>
+  <p>A의 값은 4, 5, 6이고 B의 값은 0, 5, 10입니다. 둘 다 합이 15라서 평균은 5입니다. 하지만 평균에서 가장 멀리 떨어진 값까지의 거리는 A에서 1, B에서 5입니다. 평균 하나로는 이 차이를 알 수 없습니다.</p>
+  <h2>그다음에 조건을 확인합니다</h2>
+  <p>작은 예제 하나로 어떤 주장이 틀렸다는 사실을 보일 수 있습니다. 반대로 몇 가지 예제가 잘 맞았을 때는 아직 할 일이 남습니다. 어느 조건에서 항상 맞는지, 그 이유를 어떻게 설명할 수 있는지 살펴봅니다.</p>
+  <p>앞으로 이곳에 수학과 알고리즘을 공부하며 만난 질문과 그 풀이를 차곡차곡 올리겠습니다.</p>
+ </div>
+</article>
+</main>
+<footer class="wrap"><span>© dev-ryujihyun.github.io</span><a href="https://github.com/dev-ryujihyun" rel="noreferrer">GitHub ↗</a></footer>
+</body>
+</html>

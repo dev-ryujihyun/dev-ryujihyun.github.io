@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+ <pattern id="grid" patternUnits="userSpaceOnUse" width="19" height="19"><path d="M0 19V0H19" stroke="#608c79" opacity=".4" stroke-width="1.1"/></pattern>
+ <pattern id="paper" width="5" height="6" patternUnits="userSpaceOnUse"><path d="M1 2l.4 0M3 5h.2" stroke="#745636" stroke-width=".7" opacity=".2"/></pattern>
+ <pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(33)"><path d="M1 0V6" stroke="#153c35" stroke-width=".7" opacity=".42"/></pattern>
+</defs>
+<g transform="rotate(-8 250 177)">
+ <rect x="48" y="65" width="396" height="237" fill="url(#grid)"/>
+ <path d="M64 97h26m-13-13v26m325 150h28m-14-14v28M300 49h16m-8-8v16" stroke="#799f90" stroke-width="1.6"/>
+</g>
+<circle cx="337" cy="127" r="94" fill="#ed9065"/>
+<circle cx="337" cy="127" r="94" fill="url(#paper)"/>
+<path d="M77 217Q53 104 193 64T428 93" stroke="#316c5b" stroke-width="1.6" stroke-dasharray="5 6"/>
+<g stroke="#163f35" stroke-width="2.4">
+ <path fill="#fdf9e9" d="m136 87 8-2-5 8-2 7-4-8-7-3Z"/>
+ <path fill="#fbd18b" d="M427 48q3 14 14 15-12 3-14 16-3-12-15-16 12-2 15-15Z"/>
+ <circle cx="397" cy="38" r="4" fill="#e97d4c"/>
+ <path d="m57 261-17 6m28 9-7 11m-5-41-16-4"/>
+</g>
+<path d="m102 291 127 54 230-69-162-47Z" fill="#789b87" opacity=".26"/>
+<g stroke="#173f36" stroke-width="2.8">
+ <path d="M87 240 294 176 442 241q10 5 6 15l-8 13-209 65-145-66q-15-13 1-28Z" fill="#245c4c"/>
+ <path d="m232 308 206-64q-5 11-1 21l-205 63q-10-8 0-20Z" fill="#e7d9b6"/>
+ <path d="m247 314 169-52m-113 40 59-18" stroke="#aa966c" stroke-width="1"/>
+ <path d="m96 244 140 63q-11 13-3 25l-144-64q-13-12 7-24Z" fill="#32705d"/>
+ <path d="m115 254-4 5-2 8 1 9m99 21q-8 10-5 21" stroke="#ebd298" stroke-width="4"/>
+ <path d="m144 271 35 16" stroke="#efd499" stroke-width="2"/>
+ <path d="m88 243 208-61 147 58-209 68Z" fill="#1e5444"/>
+ <path d="m77 161 158-40 185 12 25 139-177 23-175-20Z" fill="#dd6840" transform="rotate(-7 245 200)"/>
+ <path d="m71 184 172-37 160-33 42 130-178 47-180-18Z" fill="#ed8050"/>
+ <path d="M76 166q97-40 172-4 61-53 150-65l39 139q-87 10-172 49-95-25-173-19Z" fill="#e4d8bc"/>
+ <path d="M74 154q98-44 173 2 63-58 148-67l37 142q-83 4-167 52-85-29-174-23Z" fill="#f8efd9"/>
+ <path d="M76 135q89-41 165 12 53-62 145-71l39 145q-91 5-160 60-69-45-169-28Z" fill="#fff9e8"/>
+ <path d="M241 147q12 100 24 134" stroke-width="2"/>
+ <path d="M241 147q-15-10-25-14l27 137 22 11Z" fill="url(#hatch)" stroke="none"/>
+ <path d="m269 279 32-19 13 41-11-5-8 12-10-37" fill="#e4673c" stroke-width="2"/>
+ <path d="M109 143q54-20 100 0m-94 12q53-18 94-1M125 212q47-7 89 5m-86 6q49-7 87 5m-85 5q19-4 40-1" stroke="#668575" stroke-width="2"/>
+ <path d="M135 177q27-13 67 1l3 22q-35-8-66-1Z" fill="#f1c573" stroke="none"/>
+ <path d="m145 194 4-19 9 17 5-11m10 1 14-1m-13 6 12-1m6-7 6 13 5-9" stroke-width="1.8"/>
+ <path d="M284 142q36-33 84-36m-77 45q23-19 50-25m-35 112q37-23 91-32" stroke="#7b8f7e" stroke-width="2"/>
+ <g stroke-width="2.4">
+  <path d="m295 194 40-34 47-11-17 47-30-36m-40 34 70 2" stroke="#295242"/>
+  <circle cx="295" cy="194" r="7" fill="#ef8153"/><circle cx="335" cy="160" r="7" fill="#49856d"/>
+  <circle cx="382" cy="149" r="7" fill="#ffefd1"/><circle cx="365" cy="196" r="7" fill="#f2bd57"/>
+ </g>
+</g>
+<g transform="rotate(17 166 159)" stroke="#173f36" stroke-width="2.2">
+ <path d="M152 37h19l-1 154-10 25-8-25Z" fill="#183b31" opacity=".12" stroke="none" transform="translate(6 4)"/>
+ <path fill="#ffd185" d="m151 186 2-146h18l-2 146-10 25Z"/>
+ <path fill="#e8824f" d="m151 186 2-146h6l-2 145 3 2-1 24Z"/>
+ <path fill="#f4e4c3" d="m151 186 6-2 4 3 8-1-10 25Z"/>
+ <path fill="#173f36" d="m156 203 7-1-4 9Z"/>
+ <path fill="#e8824f" d="M153 46V35q10-8 18 0v12Z"/>
+ <path fill="#e2dece" d="M152 45h20v11l-20-1Z"/>
+ <path d="m155 49 14 1m-13 3 10-1" stroke-width="1"/>
+</g>
+<path d="M305 36q-17-21-32 1-21-1-18 16-1 7 12 7h58c18 0 17-17 3-17q-4-16-23-7Z" fill="#fff9e8" stroke="#163f35" stroke-width="2.2"/>
+</svg>
